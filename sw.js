@@ -1,6 +1,9 @@
-const C = 'khoroch-v1';
+const C = 'khoroch-v2';
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(C).then(c => c.addAll(['./', 'index.html', 'icon-192.png', 'icon-512.png'])));
+  e.waitUntil(caches.open(C).then(c => c.addAll([
+    './', 'index.html', 'manifest.webmanifest',
+    'icon-192.png', 'icon-512.png', 'icon-maskable-512.png'
+  ])));
   self.skipWaiting();
 });
 self.addEventListener('activate', e => {
