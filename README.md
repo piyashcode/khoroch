@@ -2,13 +2,13 @@
 
 The expense tracker is a static web app. Publish the repository root over HTTPS
 (for example, with GitHub Pages) to use it as an installable PWA. Expense data is
-stored in the browser on the device.
+stored locally on the device, with CSV export available from the backup section.
 
 ## Android APK
 
 The Android wrapper packages the web app and its logo, so it works offline and
-keeps its data on the device. Build a debug APK with JDK 17, Android SDK 35, and
-Gradle 8.9:
+keeps its data on the device. CSV export opens the Android file picker. Build a
+debug APK with JDK 17, Android SDK 35, and Gradle 8.9:
 
 ```sh
 gradle -p android assembleDebug
